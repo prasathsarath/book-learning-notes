@@ -1,0 +1,16 @@
+#+title: Notes
+
+* Chapter 2
+1. Overfitting
+2. HyperParameter Tuning
+3. Hyperparameter
+   1. it controls the training
+4. Parameters -- internal values of neurons
+5. activation functions -- to execute a function on the data, while it flows through the neurons
+6. ReLU - rectified linear unit
+7. Ground Truth -- correct answers
+8. forward
+9. backward
+10. logits -- log probabilities
+11. NLLLoss -- Negative Log Likelihood Loss
+12. Adam
