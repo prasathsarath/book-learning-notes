@@ -14,3 +14,6 @@
 10. logits -- log probabilities
 11. NLLLoss -- Negative Log Likelihood Loss
 12. Adam
+13. Overfitting -- model have become overspecialized with the training data
+14. EarlyStopping --  to stop the training if it reaches for certain accuracy level
+15. 
